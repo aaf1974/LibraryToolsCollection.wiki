@@ -1,3 +1,4 @@
-Welcome to the LibraryToolsCollection wiki!
+### Welcome to the LibraryToolsCollection wiki! 
+**Краткое описание проекта:**
 * SimpleStruct
 * ExtensionLibrary
